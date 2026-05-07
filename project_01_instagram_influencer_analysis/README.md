@@ -4,6 +4,21 @@
 인스타그램 인플루언서 데이터를 활용해 팔로워 수, 평균 좋아요, 참여율, 영향력 점수를 비교하고,
 브랜드 마케팅 관점에서 어떤 계정을 주목해야 하는지 분석했습니다.
 
+## 프로젝트 폴더 구조
+```text
+project_01_instagram_influencer_analysis/
+├── README.md
+├── notebooks/
+│   └── instagram_influencer_preprocessing_eda.ipynb
+├── data/
+│   └── processed/
+│       └── insta_influencers_tableau_ready.csv
+├── dashboard/
+│   └── tableau_public_link.md
+└── assets/
+    └── dashboard_thumbnail.png
+```
+
 ## 2. 분석 질문
 1. 팔로워 수가 많으면 평균 좋아요도 많을까?
 2. 팔로워 수가 많으면 영향력 점수도 높을까?
