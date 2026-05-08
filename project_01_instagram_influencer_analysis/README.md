@@ -57,3 +57,6 @@ project_01_instagram_influencer_analysis/
 ## 8. 회고
 이번 프로젝트를 통해 단순히 숫자를 비교하는 것이 아니라,
 의사결정 기준에 따라 분석 결과가 달라질 수 있다는 점을 확인했습니다.
+
+## 9. 관련 블로그
+- [네이버 블로그 - 프로젝트 과정 및 상세 리뷰](https://blog.naver.com/kimsu0901)
